@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verhuisd naar /sport</title>
+<script>
+  // henicolai.github.io/schaatsrondjes/... → henicolai.github.io/sport/...
+  var rest = location.pathname.replace(/^\/schaatsrondjes\/?/, '');
+  location.replace('https://henicolai.github.io/sport/' + rest + location.search + location.hash);
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#0b1620;color:#eaf4fb;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;text-align:center}a{color:#7fd3ff}</style>
+</head>
+<body><p>De apps zijn verhuisd naar <a href="https://henicolai.github.io/sport/">henicolai.github.io/sport</a>.<br>Je wordt doorgestuurd…</p></body>
+</html>
